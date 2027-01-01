@@ -138,7 +138,13 @@ details a:hover{color:var(--accent)}
 .paper sup{font:600 .72em var(--sans);line-height:0;scroll-margin-top:5rem}
 .source-note:focus,.paper sup:focus{background:color-mix(in srgb,var(--accent) 10%,transparent);outline:1px solid var(--accent)}
 @media print{.prose .sources p{font-size:10pt}.sources a{color:inherit}}
-.paper em,.sources em,.prose h1 em,.card em,.row em{font-style:italic}.paper strong,.sources strong{font-weight:700}.stanza h3 q{quotes:"“" "”";font-weight:600}.prose .stanza h3{font-weight:400}</style>
+.paper em,.sources em,.prose h1 em,.card em,.row em{font-style:italic}.paper strong,.sources strong{font-weight:700}.stanza h3 q{quotes:"“" "”";font-weight:600}.prose .stanza h3{font-weight:400}
+.paper>p{margin:1em 0 0;text-indent:0;orphans:3;widows:3}
+.paper>p+p{margin-top:.4em;text-indent:1.5em}
+.paper>blockquote:not(.stanza){margin:1.25em clamp(1em,5%,2.5em);text-indent:0}
+.paper>blockquote:not(.stanza) p{margin:.5em 0;text-indent:0}
+@media screen and (max-width:600px){.paper>p+p{text-indent:1.1em}}
+</style>
 <script>try{document.documentElement.classList.toggle('dark',localStorage.penTheme==='dark')}catch{}</script>
 
 </head>
